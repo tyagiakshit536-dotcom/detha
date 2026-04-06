@@ -1,0 +1,121 @@
+/* Webflow v1.x utility stylesheet — detha.webflow.css */
+*,*:before,*:after{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}
+html{font-family:sans-serif;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{margin:0}
+article,aside,details,figcaption,figure,footer,header,hgroup,main,menu,nav,section,summary{display:block}
+audio,canvas,progress,video{display:inline-block;vertical-align:baseline}
+audio:not([controls]){display:none;height:0}
+[hidden],template{display:none}
+a{background-color:transparent}
+a:active,a:hover{outline:0}
+img{border:0}
+svg:not(:root){overflow:hidden}
+hr{box-sizing:content-box;height:0}
+button,input,optgroup,select,textarea{color:inherit;font:inherit;margin:0}
+button{overflow:visible}
+button,select{text-transform:none}
+button,html input[type=button],input[type=reset],input[type=submit]{-webkit-appearance:button;cursor:pointer}
+button[disabled],html input[disabled]{cursor:default}
+input{line-height:normal}
+input[type=checkbox],input[type=radio]{box-sizing:border-box;padding:0}
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{height:auto}
+input[type=search]{-webkit-appearance:textfield;-moz-box-sizing:content-box;-webkit-box-sizing:content-box;box-sizing:content-box}
+textarea{overflow:auto}
+table{border-collapse:collapse;border-spacing:0}
+td,th{padding:0}
+
+/* ── Webflow Reset ── */
+.w-webflow-badge,.w-webflow-badge *{position:fixed;display:none!important;z-index:100000}
+html{height:100%}
+body{min-height:100%;background-color:#fff;font-family:Arial,sans-serif;font-size:14px;line-height:20px;color:#333}
+img{max-width:100%;vertical-align:middle;display:inline-block}
+.w-layout-grid{display:-ms-grid;display:grid;grid-auto-columns:1fr;-ms-grid-columns:1fr 1fr;grid-template-columns:1fr 1fr;-ms-grid-rows:auto auto;grid-template-rows:auto auto;grid-row-gap:16px;grid-column-gap:16px}
+button,[type=button],[type=reset],[type=submit]{border:0;cursor:pointer;-webkit-appearance:button}
+*:focus{outline:0}
+select{border:0;background-color:transparent}
+.w-form-label{display:block;margin-bottom:5px;font-weight:700}
+
+/* ── Webflow Nav ── */
+.w-nav{position:relative;background:#ddd;z-index:1000}
+.w-nav:before,.w-nav:after{content:" ";display:table;grid-column-start:1;grid-row-start:1;grid-column-end:2;grid-row-end:2}
+.w-nav:after{clear:both}
+.w-nav-brand{position:relative;float:left;text-decoration:none;color:#333}
+.w-nav-link{position:relative;display:inline-block;vertical-align:top;text-decoration:none;color:#222;padding:20px;text-align:left;margin-left:auto;margin-right:auto}
+.w-nav-link.w--current{color:#0082f3}
+.w-nav-menu{position:relative;float:right}
+.w--nav-link-open{max-width:none;display:block}
+.w-nav-overlay{position:absolute;overflow:hidden;top:100%;left:0;right:0;width:100%;display:none;-webkit-overflow-scrolling:touch}
+.w-nav-overlay .w--nav-dropdown-list-open{top:0}
+.w--nav-dropdown-open>.w-dropdown-toggle,.w--nav-dropdown-open>.w-nav-link{padding-bottom:10px}
+.w--nav-dropdown-open .w-dropdown-list{display:block}
+
+/* ── Webflow Container ── */
+.w-container{margin-left:auto;margin-right:auto;max-width:940px}
+.w-container:before,.w-container:after{content:" ";display:table;grid-column-start:1;grid-row-start:1;grid-column-end:2;grid-row-end:2}
+.w-container:after{clear:both}
+.w-container .w-row{margin-left:-10px;margin-right:-10px}
+
+/* ── Webflow Buttons ── */
+.w-button{display:inline-block;padding:9px 15px;background-color:#3898ec;color:#fff;border:0;line-height:inherit;text-decoration:none;cursor:pointer;border-radius:0}
+
+/* ── Webflow Slider ── */
+.w-slider{position:relative;height:300px;text-align:center;background:#ddd;clear:both;-webkit-tap-highlight-color:rgba(0,0,0,0);tap-highlight-color:rgba(0,0,0,0)}
+.w-slider-mask{position:relative;display:block;overflow:hidden;z-index:1;left:0;right:0;height:100%;white-space:nowrap}
+.w-slide{position:relative;display:inline-block;vertical-align:top;width:100%;height:100%;white-space:normal;text-align:left}
+.w-slider-nav{position:absolute;z-index:2;top:auto;right:0;bottom:0;left:0;margin:auto;padding-top:10px;height:40px;text-align:center;-webkit-tap-highlight-color:rgba(0,0,0,0);tap-highlight-color:rgba(0,0,0,0)}
+.w-slider-nav.w-round>div{border-radius:100%}
+.w-slider-nav.w-num>div{width:auto;height:auto;padding:.2em .5em;font-size:inherit;line-height:inherit}
+.w-slider-nav.w-shadow>div{box-shadow:0 0 3px 1px rgba(0,0,0,.3)}
+.w-slider-nav-invert{color:#fff}
+.w-slider-nav-invert>div{background-color:rgba(34,34,34,.4)}
+.w-slider-nav-invert>div.w-active{background-color:#222}
+.w-slider-dot{position:relative;display:inline-block;width:1em;height:1em;background-color:rgba(255,255,255,.4);cursor:pointer;margin:0 3px .5rem;border-radius:1em}
+.w-slider-dot.w-active{background-color:#fff}
+.w-slider-arrow-left,.w-slider-arrow-right{position:absolute;width:80px;top:0;right:0;bottom:0;left:0;cursor:pointer;overflow:hidden;color:#fff;-webkit-tap-highlight-color:rgba(0,0,0,0);tap-highlight-color:rgba(0,0,0,0);-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}
+.w-slider-arrow-left{z-index:3;right:auto}
+.w-slider-arrow-right{z-index:4;left:auto}
+.w-icon-slider-left,.w-icon-slider-right{position:absolute;margin:auto;top:0;right:0;bottom:0;left:0;width:1em;height:1em;font-size:2em}
+
+/* ── Webflow Overflow Hidden ── */
+.w-overflow-scroll{overflow:scroll}
+.w-overflow-auto{overflow:auto}
+
+/* ── Webflow Dynamic List ── */
+.w-dyn-list{margin:0;padding:0}
+.w-dyn-items{position:relative}
+.w-dyn-item{position:relative}
+.w-dyn-bind-empty{display:none!important}
+.w-condition-invisible{display:none!important}
+
+/* ── Webflow Ix2 ── */
+.w-ix-hook-touch{cursor:pointer;-webkit-tap-highlight-color:transparent}
+
+/* ── Webflow Rich Text ── */
+.w-richtext:before,.w-richtext:after{content:" ";display:table}
+.w-richtext:after{clear:both}
+.w-richtext ol,.w-richtext ul{overflow:hidden}
+.w-richtext .w-richtext-figure-selected.w-richtext-figure-type-image div,.w-richtext .w-richtext-figure-selected.w-richtext-figure-type-video div:after{outline:2px solid #2895f7}
+.w-richtext .w-richtext-figure-type-image,.w-richtext .w-richtext-figure-type-video{position:relative}
+
+/* ── Webflow Scroll ── */
+.w-scroll-into-view{scroll-margin-top:0}
+
+/* ── Webflow Background Video ── */
+.w-background-video{position:relative;overflow:hidden;display:block;background-color:#000}
+.w-background-video>video{background-size:cover;background-position:50% 50%;position:absolute;margin:auto;width:100%;height:100%;right:-100%;bottom:-100%;top:-100%;left:-100%;object-fit:cover;z-index:0}
+.w-background-video>video::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+
+/* ── Webflow Marquee / Ticker ── */
+.w-dyn-list>.w-dyn-items>.w-dyn-item{display:flex;align-items:center}
+
+/* ── Utility ── */
+.w-embed{float:left;width:100%}
+.w-embed iframe{width:100%;border:0}
+
+/* ── Webflow Hidden / Visible ── */
+[class*="w-col-"]{position:relative;float:left;width:100%;min-height:1px;padding-left:10px;padding-right:10px}
+.w-col-12{width:100%}
+.w-col-6{width:50%}
+.w-col-4{width:33.33333333%}
+.w-col-3{width:25%}
+@media screen and (max-width:767px){[class*="w-col-"]{width:100%!important}}
